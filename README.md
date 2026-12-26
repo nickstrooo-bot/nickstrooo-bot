@@ -25,19 +25,6 @@ speed.
 
 → [iron-dome-honeypot](https://github.com/nickstrooo-bot/iron-dome-honeypot)
 
-## Home Dome
-
-The same doctrine, moved indoors. A guardian that sits at a home's
-DNS door, stops the calls a household never asked for — trackers,
-data brokers, the phishing knock — notices a stranger device the
-first time it speaks, and once a week explains itself out loud, in
-plain language, in under two minutes.
-
-It's a gift too. Free, open source, given away like the dome —
-one doctrine, two domes.
-
-→ [home-dome](https://github.com/nickstrooo-bot/home-dome)
-
 ## Also mine
 
 - **[FreeTree](https://github.com/nickstrooo-bot/freetree)** — a link-in-bio
