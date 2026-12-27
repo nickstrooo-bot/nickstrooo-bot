@@ -25,6 +25,12 @@ speed.
 
 → [iron-dome-honeypot](https://github.com/nickstrooo-bot/iron-dome-honeypot)
 
+## The games
+
+Two playable games, both free in the browser, both built the same way as everything else here — designed and directed by voice, shipped.
+
+- **[Sealbound](https://github.com/nickstrooo-bot/sealbound)** — a medieval monster-tamer RPG built blind-first: 168 forms, fully playable by ear with a screen reader, and drawn for sighted players too. Free demo: [play it in the browser](https://nickstrooo-bot.github.io/sealbound/).
+- **[Conveyor Belt Sushi](https://github.com/nickstrooo-bot/conveyor-belt-sushi)** — an arcade game: eat the sushi off the belt, swipe away the food that isn't. Built for my wife to play. [Play it](https://nickstrooo-bot.github.io/conveyor-belt-sushi/).
 ## Also mine
 
 - **[FreeTree](https://github.com/nickstrooo-bot/freetree)** — a link-in-bio
